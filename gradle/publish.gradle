@@ -8,7 +8,7 @@ publishing {
         pom {
             name = project.name
             description = project.description
-            url = 'https://github.com/asciidoctor/asciidoctorj-revealjs'
+            url = 'https://github.com/asciidoctor/asciidoctorj-reveal.js'
             inceptionYear = '2013'
             licenses {
                 license {
@@ -19,10 +19,10 @@ publishing {
             }
             issueManagement {
                 system = 'github'
-                url = 'https://github.com/asciidoctor/asciidoctorj-revealjs/issues'
+                url = 'https://github.com/asciidoctor/asciidoctorj-reveal.js/issues'
             }
             scm {
-                url = 'https://github.com/asciidoctor/asciidoctorj-revealjs'
+                url = 'https://github.com/asciidoctor/asciidoctorj-reveal.js'
             }
             developers {
                 developer {
